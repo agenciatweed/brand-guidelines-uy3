@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## Novembro de 2026 · Fundos de rede
+
+- Adicionados dois fundos de rede (horizontal 2576 × 1717 px e vertical 1717 × 2576 px) para cenas de fundo escuro, de uso opcional, em [`fundos/`](fundos/).
+- Regras de uso, contrastes e CSS em [`fundos/README.md`](fundos/README.md), com dois exemplos de aplicação (slide 16:9 e story 9:16).
+- O manual em PDF continua na v1.0 e ainda não inclui os fundos. Eles devem entrar na próxima edição.
+
 ## 1.0 · Novembro de 2026
 
 Primeira edição do Manual de Identidade Visual da UY3 e deste repositório.

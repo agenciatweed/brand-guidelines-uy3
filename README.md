@@ -13,6 +13,7 @@
   <a href="manual/Manual_de_Identidade_Visual_UY3_v1.0.pdf"><b>Baixar o manual (PDF)</b></a> ·
   <a href="#logotipo">Logotipo</a> ·
   <a href="#cores">Cores</a> ·
+  <a href="#fundos">Fundos</a> ·
   <a href="#tipografia">Tipografia</a> ·
   <a href="#tokens-de-design">Tokens</a> ·
   <a href="#estrutura-do-repositório">Estrutura</a>
@@ -161,6 +162,29 @@ A tabela completa está nas páginas 24 e 25 do manual.
 
 ---
 
+## Fundos
+
+Duas imagens de rede, uma horizontal e uma vertical, para compor cenas de fundo escuro. São **opcionais**: Carbono Profundo liso continua sendo o fundo escuro padrão.
+
+<p>
+  <img src="fundos/exemplos/exemplo-slide-16x9.jpg" width="560" alt="Exemplo de slide 16:9 sobre o fundo de rede horizontal">
+  <img src="fundos/exemplos/exemplo-story-9x16.jpg" width="176" alt="Exemplo de story 9:16 sobre o fundo de rede vertical">
+</p>
+
+| Arquivo | Formato | Uso indicado |
+|---|---|---|
+| [`UY3_fundo_rede_horizontal.jpg`](fundos/UY3_fundo_rede_horizontal.jpg) | 2576 × 1717 px · 3:2 | Slides, banners, vídeo, painéis horizontais, hero |
+| [`UY3_fundo_rede_vertical.jpg`](fundos/UY3_fundo_rede_vertical.jpg) | 1717 × 2576 px · 2:3 | Stories, posts 4:5, cartazes, telas de celular |
+
+**Regras essenciais:**
+- Só em composições escuras. Nunca atrás de tabelas, gráficos ou textos longos.
+- Escalar com `cover`, sem distorcer, recolorir ou aplicar filtros. Não combinar com o degradê nem com fundo Brasa.
+- Texto em Tinta Clara e logotipo principal ou negativo. Posicione o texto em áreas com menos nós ou use um véu de Carbono Profundo atrás dele.
+
+Regras completas, contrastes e CSS em [`fundos/README.md`](fundos/README.md). Recurso adicionado depois da v1.0 do manual.
+
+---
+
 ## Tipografia
 
 **Família única: [Inter](https://rsms.me/inter/)**, de Rasmus Andersson, sob a SIL Open Font License 1.1.
@@ -209,6 +233,7 @@ Os tokens estão disponíveis em [`tokens/uy3-tokens.css`](tokens/uy3-tokens.css
 - **Casca dupla:** contêiner externo com raio de 2 rem e núcleo interno com raio calculado por subtração do respiro.
 - **Botões:** sempre pill, com o ícone em círculo próprio encostado à direita.
 - **Ícones:** traço fino de 1,5 a 1,8, viewBox 24, sem preenchimento.
+- **Fundos de rede:** única textura aprovada além do Carbono liso. Veja [Fundos](#fundos).
 - **Fotografia:** tecnologia aplicada e operação real. Nunca usar imagens de dinheiro, cofres, setas de crescimento, aperto de mão ou imagens genéricas de IA.
 - **Dados:** Brasa para a série em foco, Tinta Suave para as demais, rótulo direto, fonte e data sempre informadas.
 
@@ -228,6 +253,7 @@ brand-guidelines-uy3/
 ├── cores/
 │   ├── amostras/      Amostras SVG da paleta
 │   └── degrade-1505c-173c.svg
+├── fundos/            Fundos de rede (horizontal e vertical) e exemplos de aplicação
 ├── tipografia/
 │   └── inter/         Distribuição oficial da Inter 4.1 (variável, estática, web e extras)
 ├── tokens/            Variáveis CSS e JSON
